@@ -178,7 +178,7 @@ footer { margin-top: 3.5rem; color: var(--mute); font-size: .82rem; border-top: 
 
 <p>The central object of study in my research is the <em>structure</em> of learned representations. I have worked on what kind of structure <em>emerges</em> across learning paradigms such as self-supervised, multi-view and supervised learning, how such structure can be <em>induced</em> by design through principled objectives, and how interpretable structure can be <em>imposed</em> on the representations of already trained models. I am also interested in the challenges that specific applications raise, from audio-visual data to cryo-EM and Earth observation.</p>
 
-<p>I received my Ph.D. in Computer Science from NKUA in June 2026 under the supervision of Yannis Panagakis, supported by a competitive national Ph.D. Fellowship (14% acceptance rate). From 2021 to 2026 I worked at NCSR “Demokritos” with <a href="https://scholar.google.com/citations?user=BeIoqhwAAAAJ">Theodoros Giannakopoulos</a>. I also hold an integrated M.Eng. in Electrical and Computer Engineering from the National Technical University of Athens, where my diploma thesis, supervised by <a href="https://scholar.google.com/citations?user=zFDLf0UAAAAJ">Dimitris Fotakis</a>, earned an honourable mention for the best 2023 paper in <em>Environmental and Resource Economics</em>. My work has been published in the most competitive machine learning venues, including three first-author papers at ICML and a spotlight paper at NeurIPS 2026 (top 1.2%). I received a Gold Reviewer Award at ICML 2026 and regularly review for NeurIPS, ICML, ICLR, and CVPR.</p>
+<p>I received my Ph.D. in Machine Learning from NKUA in June 2026 under the supervision of Yannis Panagakis, supported by a competitive national Ph.D. Fellowship (14% acceptance rate). From 2021 to 2026 I worked at NCSR “Demokritos” with <a href="https://scholar.google.com/citations?user=BeIoqhwAAAAJ">Theodoros Giannakopoulos</a>. I also hold an integrated M.Eng. in Electrical and Computer Engineering from the National Technical University of Athens, where my diploma thesis, supervised by <a href="https://scholar.google.com/citations?user=zFDLf0UAAAAJ">Dimitris Fotakis</a>, earned an honourable mention for the best 2023 paper in <em>Environmental and Resource Economics</em>. My work has been published in the most competitive machine learning venues, including three first-author papers at ICML and one at ICLR, as well as a spotlight paper at NeurIPS 2026 (top 1.2%). I received a Gold Reviewer Award at ICML 2026 and regularly review for NeurIPS, ICML, ICLR, and CVPR.</p>
 
 <h2 class="serif">Research</h2>
 <p class="lede">Below is my research organized in three different ways, namely (i) by research area, (ii) by research question and (iii) by data modality. Selecting a panel shows its papers, and a paper may appear in more than one category.</p>
@@ -198,9 +198,11 @@ footer { margin-top: 3.5rem; color: var(--mute); font-size: .82rem; border-top: 
 
 <h2 class="serif">News</h2>
 <ul class="rows">
-  <li><span class="y">Sep 2026</span><span>fmxcoders accepted at NeurIPS 2026 as a <b>Spotlight</b>.</span></li>
-  <li><span class="y">Jun 2026</span><span>Ph.D. defended at NKUA, <em>Principled Contrastive Learning</em>.</span></li>
-  <li><span class="y">May 2026</span><span>Two first-author papers accepted at ICML 2026, Neural Collapse by Design and PolySAE.</span></li>
+  <li><span class="y">Dec 2026</span><span>Joint first-author paper <a href="https://arxiv.org/abs/2610.32894">LoCA</a> accepted at ICLR 2027.</span></li>
+  <li><span class="y">Sep 2026</span><span><a href="https://arxiv.org/abs/2605.09438">fmxcoders</a> accepted at NeurIPS 2026 as a <b>Spotlight</b>.</span></li>
+  <li><span class="y">Jun 2026</span><span>Ph.D. defended at NKUA, <a href="https://www.didaktorika.gr/eadd/handle/10442/63167?locale=en"><em>Principled Contrastive Learning</em></a>.</span></li>
+  <li><span class="y">May 2026</span><span>First-author paper <a href="https://arxiv.org/abs/2605.20302">Neural Collapse by Design</a> accepted at ICML 2026.</span></li>
+  <li><span class="y">May 2026</span><span>First-author paper <a href="https://arxiv.org/abs/2602.01322">PolySAE</a> accepted at ICML 2026.</span></li>
   <li><span class="y">Apr 2026</span><span>Gold Reviewer Award at ICML 2026.</span></li>
 </ul>
 
@@ -216,7 +218,7 @@ footer { margin-top: 3.5rem; color: var(--mute); font-size: .82rem; border-top: 
 <h2 class="serif">Service</h2>
 <p>Reviewer for ICLR 2026–27, NeurIPS 2026, ICML 2026, CVPR 2026, IEEE TPAMI 2025, IEEE Transactions on Multimedia 2024, ICASSP 2024–25.</p>
 
-<footer>Last updated October 2026</footer>
+<footer>Last updated December 2026</footer>
 </main>
 
 <!-- ============================================================
@@ -290,6 +292,18 @@ window.PAPERS = [
     modalities: ["images"],
   },
   {
+    title: "LoCA: Enabling Multi-Modality in Geospatial Location Encoders",
+    authors: ["P. Koromilas", "E. Vali", "et al."],
+    venue: "ICLR 2027",
+    short: "ICLR 2027",
+    note: "",
+    links: { pdf: "https://arxiv.org/abs/2610.32894" },
+    areas: ["self-supervised", "multimodal"],
+    questions: ["applications"],
+    modalities: ["earth observation"],
+    application: "Earth observation",
+  },
+  {
     title: "A Principled Framework for Multi-View Contrastive Learning",
     authors: ["P. Koromilas", "E. Georgiou", "G. Bouritsas", "T. Giannakopoulos", "M. A. Nicolaou", "Y. Panagakis"],
     venue: "arXiv preprint, 2025",
@@ -300,19 +314,6 @@ window.PAPERS = [
     areas: ["self-supervised", "multimodal"],
     questions: ["understanding methods"],
     modalities: ["images"],
-  },
-  {
-    title: "LoCA: Enabling Multi-Modality in Geospatial Location Encoders",
-    authors: ["P. Koromilas", "E. Vali", "et al."],
-    venue: "arXiv preprint, 2026",
-    short: "arXiv",
-    note: "",
-    preprint: true,
-    links: { pdf: "https://arxiv.org/abs/2610.32894" },
-    areas: ["self-supervised", "multimodal"],
-    questions: ["applications"],
-    modalities: ["earth observation"],
-    application: "Earth observation",
   },
   {
     title: "Disentangling Local and Global Semantics in Diffusion Models for Image Editing",
